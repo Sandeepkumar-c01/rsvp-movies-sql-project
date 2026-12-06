@@ -1,6 +1,6 @@
-🎬 RSVP Movies SQL Analysis
+RSVP Movies SQL Analysis
 
-📌 Project Overview
+Project Overview:
 
 
 
@@ -8,7 +8,7 @@ This project analyzes movie data using SQL to extract meaningful insights relate
 
 
 
-🎯 Business Objective
+Business Objective:
 
 
 
@@ -16,7 +16,7 @@ The objective of this project is to help RSVP Movies identify the best genre, ac
 
 
 
-📌 Problem Statement
+Problem Statement:
 
 
 
@@ -44,7 +44,7 @@ This project focuses on extracting these insights using SQL.
 
 
 
-🛠️ Tools Used
+Tools Used:
 
 MySQL Workbench
 
@@ -52,7 +52,7 @@ SQL (CTEs, Joins, Window Functions, Aggregations)
 
 GitHub
 
-📊 Analysis \& Insights
+Analysis \& Insights:
 
 Q3. Movie Release Trends (Year \& Month)
 
@@ -196,7 +196,7 @@ Insight: A.L. Vijay has directed the highest number of movies among the top dire
 
 
 
-📁 Project Files
+Project Files:
 
 queries.sql → Contains all SQL queries
 
@@ -204,7 +204,7 @@ queries.sql → Contains all SQL queries
 
 
 
-📌 Final Conclusion
+Final Conclusion:
 
 Drama, Comedy, and Thriller are the most impactful genres and should be prioritized.
 
@@ -218,5 +218,5 @@ Choosing experienced directors ensures both consistency and quality.
 
 
 
-👉 Overall: RSVP Movies should focus on popular genres, strong talent, and strategic partnerships to successfully launch a global movie.
+Overall: RSVP Movies should focus on popular genres, strong talent, and strategic partnerships to successfully launch a global movie.
 
