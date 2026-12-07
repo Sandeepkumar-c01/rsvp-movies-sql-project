@@ -1,6 +1,6 @@
-RSVP Movies SQL Analysis
+**RSVP Movies SQL Analysis**
 
-Project Overview:
+**Project Overview**:
 
 
 
@@ -8,7 +8,7 @@ This project analyzes movie data using SQL to extract meaningful insights relate
 
 
 
-Business Objective:
+**Business Objective**:
 
 
 
@@ -16,7 +16,7 @@ The objective of this project is to help RSVP Movies identify the best genre, ac
 
 
 
-Problem Statement:
+**Problem Statement**:
 
 
 
@@ -44,7 +44,7 @@ This project focuses on extracting these insights using SQL.
 
 
 
-Tools Used:
+**Tools Used**:
 
 MySQL Workbench
 
@@ -52,7 +52,7 @@ SQL (CTEs, Joins, Window Functions, Aggregations)
 
 GitHub
 
-Analysis \& Insights:
+**Analysis \& Insights**:
 
 Q3. Movie Release Trends (Year \& Month)
 
@@ -60,7 +60,7 @@ Q3. Movie Release Trends (Year \& Month)
 
 
 
-Insight: Movie production was highest in 2017 and slightly decreased in 2018, followed by a significant drop in 2019. This declining trend indicates a possible slowdown in movie releases, which RSVP Movies should consider while planning their future production strategy.
+**Insight**: Movie production was highest in 2017 and slightly decreased in 2018, followed by a significant drop in 2019. This declining trend indicates a possible slowdown in movie releases, which RSVP Movies should consider while planning their future production strategy.
 
 
 
@@ -72,7 +72,7 @@ Insight: Movie production was highest in 2017 and slightly decreased in 2018, fo
 
 !\[Q3 Output](q3\_movie\_release\_trends\_3.png)
 
-Insight: Movie releases are not evenly distributed across months. March has the highest number of releases, followed by September and January, indicating that early and mid-year periods are preferred for movie releases. On the other hand, December has the lowest number of releases, suggesting reduced activity towards the end of the year.
+**Insight**: Movie releases are not evenly distributed across months. March has the highest number of releases, followed by September and January, indicating that early and mid-year periods are preferred for movie releases. On the other hand, December has the lowest number of releases, suggesting reduced activity towards the end of the year.
 
 
 
@@ -84,7 +84,7 @@ Q6. Which genre had the highest number of movies produced overall?
 
 
 
-Insight: Drama is the most produced genre with 4,285 movies, indicating strong audience demand and popularity. RSVP Movies can consider focusing on the Drama genre for their upcoming project to maximize reach and success.
+**Insight**: Drama is the most produced genre with 4,285 movies, indicating strong audience demand and popularity. RSVP Movies can consider focusing on the Drama genre for their upcoming project to maximize reach and success.
 
 
 
@@ -98,7 +98,7 @@ Q8. What is the average duration of movies in each genre?
 
 
 
-Insight:Action movies have the highest average duration (\~113 minutes), followed by Romance and Crime, while genres like Horror and Sci-Fi have shorter durations. Drama, being the most popular genre, has an average duration of around 107 minutes, suggesting an optimal movie length for audience engagement.
+**Insight**:Action movies have the highest average duration (\~113 minutes), followed by Romance and Crime, while genres like Horror and Sci-Fi have shorter durations. Drama, being the most popular genre, has an average duration of around 107 minutes, suggesting an optimal movie length for audience engagement.
 
 
 
@@ -112,7 +112,7 @@ Q11. Which are the top 10 movies based on average rating?
 
 
 
-Insight: The top-rated movies have exceptionally high average ratings, with multiple movies scoring close to or equal to 10. This indicates that highly rated movies are well-received by audiences, and focusing on strong storytelling and quality content can significantly improve a movie’s success for RSVP Movies' global strategy.
+**Insight**: The top-rated movies have exceptionally high average ratings, with multiple movies scoring close to or equal to 10. This indicates that highly rated movies are well-received by audiences, and focusing on strong storytelling and quality content can significantly improve a movie’s success for RSVP Movies' global strategy.
 
 
 
@@ -126,7 +126,7 @@ Q13. Which production house has produced the most number of hit movies (average 
 
 
 
-Insight: Dream Warrior Pictures and National Theatre Live are the top production houses, each producing the highest number of hit movies (3). This indicates their strong track record in delivering high-quality content, making them potential partners for RSVP Movies' upcoming project.
+**Insight**: Dream Warrior Pictures and National Theatre Live are the top production houses, each producing the highest number of hit movies (3). This indicates their strong track record in delivering high-quality content, making them potential partners for RSVP Movies' upcoming project.
 
 
 
@@ -138,7 +138,7 @@ Q22. Top actors in Indian movies based on average ratings
 
 
 
-Insight: Vijay Sethupathi ranks as the top actor with the highest weighted average rating (8.42), followed by Fahadh Faasil and Yogi Babu. This indicates that these actors consistently deliver high-performing movies, making them strong candidates for RSVP Movies' upcoming project targeting Indian and global audiences.
+**Insight**: Vijay Sethupathi ranks as the top actor with the highest weighted average rating (8.42), followed by Fahadh Faasil and Yogi Babu. This indicates that these actors consistently deliver high-performing movies, making them strong candidates for RSVP Movies' upcoming project targeting Indian and global audiences.
 
 
 
@@ -152,7 +152,7 @@ Q23. Top actresses in Hindi movies based on average ratings
 
 
 
-Insight: Taapsee Pannu ranks as the top actress with the highest average rating (7.74), followed by Kriti Sanon and Divya Dutta. This highlights their consistent performance in Hindi movies, making them strong choices for RSVP Movies to attract the Indian audience.
+**Insight**: Taapsee Pannu ranks as the top actress with the highest average rating (7.74), followed by Kriti Sanon and Divya Dutta. This highlights their consistent performance in Hindi movies, making them strong choices for RSVP Movies to attract the Indian audience.
 
 
 
@@ -164,7 +164,7 @@ Q26. Highest-grossing movies in top genres
 
 
 
-Insight: High-grossing movies are consistently from top genres like Drama, Comedy, and Thriller. Blockbusters such as \*Avengers: Endgame\* and \*The Lion King\* generated massive revenue, highlighting that focusing on popular genres with large-scale production can significantly improve global box office success for RSVP Movies.
+**Insight**: High-grossing movies are consistently from top genres like Drama, Comedy, and Thriller. Blockbusters such as \*Avengers: Endgame\* and \*The Lion King\* generated massive revenue, highlighting that focusing on popular genres with large-scale production can significantly improve global box office success for RSVP Movies.
 
 
 
@@ -178,7 +178,7 @@ Q27. Top production houses for multilingual hit movies
 
 
 
-Insight: Star Cinema and Twentieth Century Fox lead in producing multilingual hit movies, indicating their strong capability to appeal to diverse audiences. Partnering with such production houses can help RSVP Movies succeed in both Pan-India and international markets.
+**Insight**: Star Cinema and Twentieth Century Fox lead in producing multilingual hit movies, indicating their strong capability to appeal to diverse audiences. Partnering with such production houses can help RSVP Movies succeed in both Pan-India and international markets.
 
 
 
@@ -192,11 +192,11 @@ Q29. Top directors based on performance and output
 
 
 
-Insight: A.L. Vijay has directed the highest number of movies among the top directors, while directors like Steven Soderbergh stand out with higher average ratings and total votes. This indicates that both consistency (more movies) and quality (higher ratings) are important factors when selecting a director for RSVP Movies' upcoming project.
+**Insight**: A.L. Vijay has directed the highest number of movies among the top directors, while directors like Steven Soderbergh stand out with higher average ratings and total votes. This indicates that both consistency (more movies) and quality (higher ratings) are important factors when selecting a director for RSVP Movies' upcoming project.
 
 
 
-Project Files:
+**Project Files**:
 
 queries.sql → Contains all SQL queries
 
@@ -204,7 +204,7 @@ queries.sql → Contains all SQL queries
 
 
 
-Final Conclusion:
+**Final Conclusion**:
 
 Drama, Comedy, and Thriller are the most impactful genres and should be prioritized.
 
@@ -218,5 +218,5 @@ Choosing experienced directors ensures both consistency and quality.
 
 
 
-Overall: RSVP Movies should focus on popular genres, strong talent, and strategic partnerships to successfully launch a global movie.
+**Overall**: RSVP Movies should focus on popular genres, strong talent, and strategic partnerships to successfully launch a global movie.
 
