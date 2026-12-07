@@ -1,6 +1,6 @@
-**RSVP Movies SQL Analysis**
+**# RSVP Movies SQL Analysis**
 
-**Project Overview**:
+**## Project Overview**:
 
 
 
@@ -8,7 +8,7 @@ This project analyzes movie data using SQL to extract meaningful insights relate
 
 
 
-**Business Objective**:
+**## Business Objective**:
 
 
 
@@ -16,7 +16,7 @@ The objective of this project is to help RSVP Movies identify the best genre, ac
 
 
 
-**Problem Statement**:
+**## Problem Statement**:
 
 
 
@@ -44,7 +44,7 @@ This project focuses on extracting these insights using SQL.
 
 
 
-**Tools Used**:
+**## Tools Used**:
 
 MySQL Workbench
 
@@ -52,11 +52,11 @@ SQL (CTEs, Joins, Window Functions, Aggregations)
 
 GitHub
 
-**Analysis \& Insights**:
+**## Analysis \& Insights**:
 
 Q3. Movie Release Trends (Year \& Month)
 
-!\[Q3 Output](q3\_movie\_release\_trends\_1.png)
+!\[Q3 Output](./q3\_movie\_release\_trends\_1.png)
 
 
 
